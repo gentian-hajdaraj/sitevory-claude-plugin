@@ -1,0 +1,22 @@
+{
+  "name": "sitevory",
+  "version": "0.1.1",
+  "description": "Safely read, audit and edit self-hosted WordPress sites from Claude, including Avada, Gutenberg and Elementor pages, with per-connection permissions, exact readback and restorable backups.",
+  "author": {
+    "name": "Gentian Hajdaraj",
+    "url": "https://gentian.it/"
+  },
+  "homepage": "https://gentian.it/en/sitevory-2/",
+  "license": "GPL-2.0-or-later",
+  "keywords": [
+    "wordpress",
+    "avada",
+    "elementor",
+    "gutenberg",
+    "seo",
+    "rank-math",
+    "content-editing",
+    "mcp"
+  ],
+  "icon": ".claude-plugin/icon.png"
+}

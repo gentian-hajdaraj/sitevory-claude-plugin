@@ -1,0 +1,70 @@
+# Sitevory for Claude
+
+Read, audit and safely edit self-hosted WordPress sites from Claude, including
+pages built with Avada, Gutenberg and Elementor.
+
+Sitevory is made of three parts:
+
+1. The **Sitevory WordPress plugin**, installed on your site. You choose what
+   each connection may do, and every change is backed up and checked against
+   what is actually saved.
+2. The **Sitevory connector** (remote MCP server), which links Claude to your
+   site through an administrator-approved OAuth flow. Your WordPress password
+   is never shared.
+3. **This plugin**, which teaches Claude the safe workflows for using the
+   connector.
+
+## Skills
+
+| Skill | What it does |
+|---|---|
+| `sitevory-safe-edit` | Text changes on published pages, posts and docs: phrase fixes, link updates, section replacements, full rewrites, with readback |
+| `sitevory-builder-layouts` | Insert or reorder sections on Avada/Gutenberg pages, edit Elementor widget text, build and publish Studio pages |
+| `sitevory-seo` | Review and update SEO title, description, canonical and focus keyword (Rank Math, Yoast, Telescop) |
+| `sitevory-save-recovery` | Diagnose failed or uncertain saves, handle rate limits and open editors, restore previous versions |
+| `sitevory-content-audit` | Read-only audits: topic coverage, cannibalization, SEO gaps, internal links |
+
+## Requirements
+
+- WordPress single-site installation on an HTTPS root URL (no multisite or
+  subdirectory installs).
+- Sitevory WordPress plugin installed and enabled in **Settings > Sitevory**.
+- A Claude plan that supports connectors.
+
+## Setup
+
+1. Install the Sitevory WordPress plugin on your site: download it from
+   https://gentian.it/downloads/sitevory-latest.zip, upload it in
+   **Plugins > Add New** and enable it in **Settings > Sitevory**.
+2. Install this Claude plugin:
+
+   ```
+   /plugin marketplace add gentian-hajdaraj/sitevory-claude-plugin
+   /plugin install sitevory@sitevory
+   ```
+
+   Or add the connector alone in Claude at `https://sitevory.gentian.it/mcp`.
+3. Connect. When Claude asks to connect Sitevory, enter the exact
+   HTTPS address of your site.
+4. Approve the connection in your WordPress admin and select only the
+   permissions you need.
+5. Optionally enable direct application for selected operations in
+   **Settings > Sitevory > Connections**. Without it, each change is applied
+   when an administrator approves it in WordPress.
+
+## Data and privacy
+
+The connector forwards authorized requests between Claude and your WordPress
+REST endpoints. See https://gentian.it/en/sitevory-2/ for the service
+description and data handling.
+
+- Project page: https://gentian.it/en/sitevory-2/ (Italian: https://gentian.it/sitevory/)
+- Support: https://gentian.it/en/sitevory-2/support/
+- Report an issue: open a GitHub issue in this repository.
+
+Sitevory is an independent project and is not affiliated with WordPress,
+Anthropic or OpenAI.
+
+## License
+
+GPL-2.0-or-later. See [LICENSE](LICENSE).

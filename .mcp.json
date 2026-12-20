@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sitevory": {
+      "type": "http",
+      "url": "https://sitevory.gentian.it/mcp"
+    }
+  }
+}

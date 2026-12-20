@@ -1,0 +1,17 @@
+{
+  "name": "sitevory",
+  "owner": {
+    "name": "Gentian Hajdaraj",
+    "url": "https://gentian.it/"
+  },
+  "metadata": {
+    "description": "Sitevory: safe WordPress editing, SEO and audits from Claude."
+  },
+  "plugins": [
+    {
+      "name": "sitevory",
+      "source": "./",
+      "description": "Safely read, audit and edit self-hosted WordPress sites from Claude, including Avada, Gutenberg and Elementor pages."
+    }
+  ]
+}
