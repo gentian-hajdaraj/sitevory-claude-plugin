@@ -55,11 +55,14 @@ Sitevory is made of three parts:
 ## Data and privacy
 
 The connector forwards authorized requests between Claude and your WordPress
-REST endpoints. See https://gentian.it/en/sitevory-2/ for the service
-description and data handling.
+REST endpoints. See the privacy notice and terms of use below for data
+handling, retention (rollback backups expire after 30 days) and the
+Article 28 processing terms.
 
 - Project page: https://gentian.it/en/sitevory-2/ (Italian: https://gentian.it/sitevory/)
 - Support: https://gentian.it/en/sitevory-2/support/
+- Privacy: https://gentian.it/en/sitevory-2/privacy/ (Italian: https://gentian.it/sitevory/privacy/)
+- Terms of use: https://gentian.it/en/sitevory-2/terms/ (Italian: https://gentian.it/sitevory/terms/)
 - Report an issue: open a GitHub issue in this repository.
 
 Sitevory is an independent project and is not affiliated with WordPress,
