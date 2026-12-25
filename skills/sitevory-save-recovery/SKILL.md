@@ -1,15 +1,8 @@
 ---
 name: sitevory-save-recovery
-description: >
-  This skill should be used when a Sitevory write fails or its outcome is
-  uncertain, or when the user asks to undo a change: "the save failed",
-  "NATIVE_SAVE_MANUAL_REVIEW", "TEMPLATE_OR_METADATA_DRIFT", "HTTP 429",
-  "EDITOR_ACTIVE", "did the change go through?", "undo the last change",
-  "restore the previous version", "il salvataggio è fallito", "annulla la
-  modifica", "ripristina la versione precedente". Covers diagnosis, safe
-  restore and what to report.
+description: "This skill should be used when a Sitevory write fails or its outcome is uncertain, or when the user asks to undo a change: \"the save failed\", \"NATIVE_SAVE_MANUAL_REVIEW\", \"SAVE_OUTCOME_UNKNOWN\", \"APPLY_IN_PROGRESS\", \"NOT_PENDING\", \"denied or not verified\", \"TEMPLATE_OR_METADATA_DRIFT\", \"HTTP 429\", \"EDITOR_ACTIVE\", \"did the change go through?\", \"undo the last change\", \"restore the previous version\", \"il salvataggio è fallito\", \"annulla la modifica\", \"ripristina la versione precedente\". Covers diagnosis, safe restore and what to report.\n"
 metadata:
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Failed saves, uncertainty and restore
@@ -21,10 +14,30 @@ back and records a content-free diagnostic. A failure therefore usually means
 
 ## Never
 
-- Retry a write automatically, or re-apply the same ticket.
+- Retry a write automatically, or prepare the same change again while the
+  outcome of the first attempt is unknown.
+- Re-apply a ticket for any reason other than fetching its receipt (see
+  "Uncertain outcome" below).
 - Prepare a new ticket for the same change before reading current state.
 - Loosen the request (e.g. switch to a full rewrite) to get past a check.
 - Promise the user the page is intact without reading it.
+
+## Uncertain outcome (slow saves)
+
+A save on a published article can take longer than the bridge waits
+(Avada/Rank Math hooks, cache purges). WordPress may still complete it.
+
+| Answer | Meaning | Next step |
+|---|---|---|
+| `SAVE_OUTCOME_UNKNOWN` | The bridge stopped waiting; the save may still complete | Wait about 30 s, then call the **same apply tool with the same ticket**. This is safe: it never applies twice |
+| receipt with `replayed: true` | The first attempt succeeded; this is its stored receipt | Reread and verify as usual. Do not prepare the change again |
+| `APPLY_IN_PROGRESS` | The first attempt is still running | Wait about 30 s and ask again with the same ticket, or read history and content |
+| `APPLY_ALREADY_FAILED` | The ticket ran and failed; nothing more will run | Diagnose below; prepare a new request only if the change is still missing |
+| `NOT_PENDING` | Ticket expired, rejected, or confirmed by another connection | Read history and content before anything else |
+| "denied or not verified" | Generic refusal, or an older bridge that timed out | Treat as uncertain: read history and content first |
+
+When a two-step edit (sentence, then link) hits one of these, check whether
+step one is already in the content before preparing step two.
 
 ## Diagnose
 

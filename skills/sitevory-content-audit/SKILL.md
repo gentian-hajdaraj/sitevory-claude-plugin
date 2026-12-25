@@ -1,13 +1,6 @@
 ---
 name: sitevory-content-audit
-description: >
-  This skill should be used when the user asks for a read-only analysis of a
-  WordPress site through Sitevory: "audit my site content", "which pages
-  mention X", "find keyword cannibalization", "check internal links", "which
-  articles are missing a meta description", "analizza i contenuti del sito",
-  "quali pagine parlano di", "trova cannibalizzazioni", "controlla i link
-  interni". Produces findings and a prioritized fix list without changing
-  anything.
+description: "This skill should be used when the user asks for a read-only analysis of a WordPress site through Sitevory: \"audit my site content\", \"which pages mention X\", \"find keyword cannibalization\", \"check internal links\", \"which articles are missing a meta description\", \"analizza i contenuti del sito\", \"quali pagine parlano di\", \"trova cannibalizzazioni\", \"controlla i link interni\". Produces findings and a prioritized fix list without changing anything.\n"
 metadata:
   version: "0.1.0"
 ---

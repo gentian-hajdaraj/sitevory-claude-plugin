@@ -1,13 +1,6 @@
 ---
 name: sitevory-builder-layouts
-description: >
-  This skill should be used when the user asks to work on page-builder layouts
-  through Sitevory: "add a section to this Avada page", "reorder the sections",
-  "change the Elementor heading", "edit the button text", "create a landing
-  page draft", "publish the Studio page", "aggiungi una sezione alla pagina",
-  "riordina le sezioni", "modifica il titolo in Elementor", "crea una bozza di
-  pagina". Covers Avada and Gutenberg existing layouts, Elementor widgets and
-  Studio drafts.
+description: "This skill should be used when the user asks to work on page-builder layouts through Sitevory: \"add a section to this Avada page\", \"reorder the sections\", \"change the Elementor heading\", \"edit the button text\", \"create a landing page draft\", \"publish the Studio page\", \"aggiungi una sezione alla pagina\", \"riordina le sezioni\", \"modifica il titolo in Elementor\", \"crea una bozza di pagina\". Covers Avada and Gutenberg existing layouts, Elementor widgets and Studio drafts.\n"
 metadata:
   version: "0.1.0"
 ---

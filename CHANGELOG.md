@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.0
+- Link insertion on exact plain text and the two-step "sentence with a link" flow (Sitevory RC15.35+).
+- Slow or repeated confirmations (`SAVE_OUTCOME_UNKNOWN`, `APPLY_IN_PROGRESS`) routed to save recovery.
+- Extending HTML articles that contain Avada FAQ, table, YouTube, audio or `[caption]` shortcodes with `sitevory_prepare_live_rewrite` (RC15.39).
+- New drafts for enabled editorial types such as BetterDocs `docs`, and specific `DRAFT_HTML_NOT_ALLOWED` details (RC15.38+).
+
 ## 0.1.2
 - Privacy policy URL and terms of use links.
 

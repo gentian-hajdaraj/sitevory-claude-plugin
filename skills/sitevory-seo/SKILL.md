@@ -1,12 +1,6 @@
 ---
 name: sitevory-seo
-description: >
-  This skill should be used when the user asks to review or change SEO
-  metadata on a WordPress site through Sitevory: "improve the meta
-  description", "change the SEO title", "set the focus keyword", "fix the
-  canonical", "optimize this article for SEO", "migliora la meta
-  description", "cambia il title SEO", "imposta la focus keyword", "ottimizza
-  la SEO di questa pagina". Covers Rank Math, Yoast and Telescop providers.
+description: "This skill should be used when the user asks to review or change SEO metadata on a WordPress site through Sitevory: \"improve the meta description\", \"change the SEO title\", \"set the focus keyword\", \"fix the canonical\", \"optimize this article for SEO\", \"migliora la meta description\", \"cambia il title SEO\", \"imposta la focus keyword\", \"ottimizza la SEO di questa pagina\". Covers Rank Math, Yoast and Telescop providers.\n"
 metadata:
   version: "0.1.0"
 ---
