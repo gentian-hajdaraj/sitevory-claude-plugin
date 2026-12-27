@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+- README: plain-language list of what the connector can read and change (publish, edit, upload) and what it never does.
+- Link to the published Claude directory listing.
+
 ## 0.3.0
 - Link insertion on exact plain text and the two-step "sentence with a link" flow (Sitevory RC15.35+).
 - Slow or repeated confirmations (`SAVE_OUTCOME_UNKNOWN`, `APPLY_IN_PROGRESS`) routed to save recovery.

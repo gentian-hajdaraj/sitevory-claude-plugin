@@ -14,6 +14,31 @@ Sitevory is made of three parts:
 3. **This plugin**, which teaches Claude the safe workflows for using the
    connector.
 
+## What the connector can do
+
+What it can read: posts, pages and BetterDocs articles, SEO titles, meta
+descriptions, canonical URLs and focus keywords (Rank Math or Yoast), internal
+links and the change history of each item.
+
+What it can change, in plain words:
+
+- edit the text, links and SEO metadata of published posts and pages, and
+  restore earlier versions;
+- create new drafts, add sections to existing content and reorder the sections
+  of supported page-builder layouts;
+- publish a draft, a Studio page or a layout update, only when you ask and the
+  site owner allows it; publishing can trigger the site's own notifications or
+  search-engine updates;
+- upload images to the Media Library and edit their alt text, captions and
+  descriptions;
+- change the categories, tags and featured image of a post, and rename or
+  reorder existing menu items.
+
+Sitevory does not delete posts, pages, media or users, does not send emails or
+messages, does not take payments and does not change users, roles or access.
+By default every change waits for an administrator click on an approval page
+in WordPress; direct application is a separate opt-in per connection.
+
 ## Skills
 
 | Skill | What it does |
@@ -43,7 +68,8 @@ Sitevory is made of three parts:
    /plugin install sitevory@sitevory
    ```
 
-   Or add the connector alone in Claude at `https://sitevory.gentian.it/mcp`.
+   Or add the connector alone from the Claude directory:
+   https://claude.ai/directory/sitevory
 3. Connect. When Claude asks to connect Sitevory, enter the exact
    HTTPS address of your site.
 4. Approve the connection in your WordPress admin and select only the
@@ -59,6 +85,7 @@ REST endpoints. See the privacy notice and terms of use below for data
 handling, retention (rollback backups expire after 30 days) and the
 Article 28 processing terms.
 
+- Claude directory: https://claude.ai/directory/sitevory
 - Project page: https://gentian.it/en/sitevory-2/ (Italian: https://gentian.it/sitevory/)
 - Support: https://gentian.it/en/sitevory-2/support/
 - Privacy: https://gentian.it/en/sitevory-2/privacy/ (Italian: https://gentian.it/sitevory/privacy/)
